@@ -188,15 +188,7 @@ org = "org2"
 
 # 应用链注册
 
-# 部署验证规则
-
-# 部署跨链管理合约
-
-# 启动跨链网关
-
-Pier启动之前，必须有已经在运行的应用链和中继链，并且应用链上已经部署broker合约。
-
-这些都准备好之后，Pier需要向中继链进行注册：
+以上工作都准备好之后，Pier需要向中继链进行注册：
 
 ```shell
 
@@ -204,7 +196,19 @@ pier appchain register --key=$HOME/.pier/key.json --name=fab --type=fabric --val
 
 ```
 
-注册之后，在中继链每个Pier都有唯一的ID，可以通过下面的命令进行查询
+# 部署验证规则
+
+```shell
+pier rule deploy --path ./fabric-rule.wasm
+```
+
+`--path`需要指定编译好的验证规则。
+
+# 启动跨链网关
+
+Pier启动之前，必须有已经在运行的应用链和中继链，并且应用链上已经部署broker合约。
+
+应用链注册之后，在中继链每个Pier都有唯一的ID，可以通过下面的命令进行查询
 
 ```shell
 

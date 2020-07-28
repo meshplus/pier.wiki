@@ -16,6 +16,8 @@ git clone https://github.com/meshplus/pier
 
 cd pier
 
+git checkout v1.0.0rc1
+
 make install
 
 ```
@@ -27,6 +29,8 @@ make install
 git clone https://github.com/meshplus/pier-client-fabric
 
 cd pier-client-fabric
+
+git checkout v1.0.0rc1
 
 make fabric-1.4
 

@@ -196,14 +196,14 @@ org = "org2"
 
 ```shell
 
-pier appchain register --key=$HOME/.pier/key.json --name=fab --type=fabric --validators=$HOME/.pier/fabric/fabric.validators --desc="fabric appchain for test" --version=1.4.3
+pier --repo $HOME/.pier appchain register --name=fab --type=fabric --validators=$HOME/.pier/fabric/fabric.validators --desc="fabric appchain for test" --version=1.4.3
 
 ```
 
 # 部署验证规则
 
 ```shell
-pier rule deploy --path ./fabric-rule.wasm
+pier --repo $HOME/.pier rule deploy --path ./fabric-rule.wasm
 ```
 
 `--path`需要指定编译好的验证规则。
